@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T09:00:07.706Z",
+  "generatedAt": "2026-12-07T10:00:06.659Z",
   "period": "daily",
   "windowHours": 36,
-  "storyCount": 13,
+  "storyCount": 12,
   "sources": [
     {
       "name": "The Hacker News",
@@ -27,134 +27,124 @@
   ],
   "stories": [
     {
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "publishedAt": "2026-12-05T20:33:30.000Z",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "BleepingComputer",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "publishedAt": "2026-12-05T19:29:11.000Z",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "publishedAt": "2026-12-07T09:35:00.000Z",
+      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
       "category": "Cloud & Identity",
-      "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Review IAM permissions, public exposure, audit logs and configuration drift across affected cloud services."
-    },
-    {
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "publishedAt": "2026-12-05T18:48:22.000Z",
-      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-      "category": "AI Security",
       "source": "SecurityWeek",
       "urgency": "Monitor",
-      "defensiveAction": "Review model and data access boundaries, prompt and tool permissions, sensitive-data handling, and abuse monitoring."
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "publishedAt": "2026-12-05T18:12:30.000Z",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
-      "category": "Cloud & Identity",
-      "source": "The Hacker News",
-      "urgency": "Monitor",
       "defensiveAction": "Review IAM permissions, public exposure, audit logs and configuration drift across affected cloud services."
     },
     {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "publishedAt": "2026-12-05T17:28:53.000Z",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "publishedAt": "2026-12-07T09:34:17.000Z",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "category": "Vulnerabilities & Zero-Days",
+      "source": "BleepingComputer",
+      "urgency": "High attention",
+      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "publishedAt": "2026-12-07T08:30:41.000Z",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "category": "Vulnerabilities & Zero-Days",
+      "source": "BleepingComputer",
+      "urgency": "High attention",
+      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "publishedAt": "2026-12-07T08:28:10.000Z",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "category": "Threat Intelligence",
+      "source": "The Hacker News",
+      "urgency": "Monitor",
+      "defensiveAction": "Hunt for reported indicators and behaviors in telemetry; map techniques to ATT&CK and tune detections."
+    },
+    {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "publishedAt": "2026-12-07T07:48:45.000Z",
+      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+      "category": "Vulnerabilities & Zero-Days",
+      "source": "SecurityWeek",
+      "urgency": "High attention",
+      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "publishedAt": "2026-12-07T06:16:21.000Z",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
       "category": "Vulnerabilities & Zero-Days",
       "source": "The Hacker News",
       "urgency": "High attention",
       "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
     },
     {
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "publishedAt": "2026-12-05T15:05:15.000Z",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "publishedAt": "2026-12-07T05:42:14.000Z",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "category": "Vulnerabilities & Zero-Days",
+      "source": "The Hacker News",
+      "urgency": "High attention",
+      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
+    },
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "publishedAt": "2026-12-06T21:27:55.000Z",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "category": "Vulnerabilities & Zero-Days",
+      "source": "BleepingComputer",
+      "urgency": "High attention",
+      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
+    },
+    {
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "publishedAt": "2026-12-06T21:01:30.000Z",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
       "category": "Breaches & Ransomware",
       "source": "BleepingComputer",
       "urgency": "High attention",
       "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
     },
     {
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "publishedAt": "2026-12-05T14:10:19.000Z",
-      "summary": "[...]",
-      "category": "Security Industry",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "publishedAt": "2026-12-06T18:36:49.000Z",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "category": "Breaches & Ransomware",
       "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Validate the primary source and determine whether the development changes your threat model, controls or response playbooks."
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "publishedAt": "2026-12-05T11:17:01.000Z",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "category": "Security Industry",
-      "source": "The Hacker News",
-      "urgency": "Monitor",
-      "defensiveAction": "Validate the primary source and determine whether the development changes your threat model, controls or response playbooks."
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "publishedAt": "2026-12-05T11:16:48.000Z",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-      "category": "Cloud & Identity",
-      "source": "The Hacker News",
-      "urgency": "Monitor",
-      "defensiveAction": "Review IAM permissions, public exposure, audit logs and configuration drift across affected cloud services."
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "publishedAt": "2026-12-05T11:04:59.000Z",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "The Hacker News",
       "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
+      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
     },
     {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "publishedAt": "2026-12-05T05:55:22.000Z",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "category": "Security Industry",
-      "source": "The Hacker News",
-      "urgency": "Monitor",
-      "defensiveAction": "Validate the primary source and determine whether the development changes your threat model, controls or response playbooks."
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "publishedAt": "2026-12-05T05:51:09.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "The Hacker News",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "publishedAt": "2026-12-04T21:56:42.000Z",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "category": "Threat Intelligence",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "publishedAt": "2026-12-06T17:23:14.000Z",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "category": "Breaches & Ransomware",
       "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Hunt for reported indicators and behaviors in telemetry; map techniques to ATT&CK and tune detections."
+      "urgency": "High attention",
+      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
+    },
+    {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "publishedAt": "2026-12-06T15:13:25.000Z",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "category": "Breaches & Ransomware",
+      "source": "BleepingComputer",
+      "urgency": "High attention",
+      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
     }
   ]
 }
