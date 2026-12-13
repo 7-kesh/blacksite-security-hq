@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T15:43:15.784Z",
+  "generatedAt": "2026-12-13T14:36:18.702Z",
   "period": "daily",
   "windowHours": 36,
-  "storyCount": 40,
+  "storyCount": 9,
   "sources": [
     {
       "name": "The Hacker News",
@@ -26,6 +26,26 @@
     }
   ],
   "stories": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "publishedAt": "2026-12-13T06:14:43.000Z",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "category": "Threat Intelligence",
+      "source": "The Hacker News",
+      "urgency": "Monitor",
+      "defensiveAction": "Hunt for reported indicators and behaviors in telemetry; map techniques to ATT&CK and tune detections."
+    },
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "publishedAt": "2026-12-12T17:50:56.000Z",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "category": "Breaches & Ransomware",
+      "source": "BleepingComputer",
+      "urgency": "High attention",
+      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
+    },
     {
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -91,336 +111,6 @@
       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
       "publishedAt": "2026-12-12T09:44:28.000Z",
       "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "The Hacker News",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-      "publishedAt": "2026-12-11T21:22:00.000Z",
-      "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
-      "category": "Tools & Research",
-      "source": "The Record",
-      "urgency": "Monitor",
-      "defensiveAction": "Assess applicability in a lab first, review permissions and dependencies, and add useful checks to your defensive workflow."
-    },
-    {
-      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-      "publishedAt": "2026-12-11T21:02:00.000Z",
-      "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
-      "category": "Breaches & Ransomware",
-      "source": "The Record",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "publishedAt": "2026-12-11T20:16:48.000Z",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "category": "Breaches & Ransomware",
-      "source": "BleepingComputer",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-      "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-      "publishedAt": "2026-12-11T19:44:00.000Z",
-      "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "The Record",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "publishedAt": "2026-12-11T19:28:28.000Z",
-      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-      "category": "Cloud & Identity",
-      "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Review IAM permissions, public exposure, audit logs and configuration drift across affected cloud services."
-    },
-    {
-      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-      "publishedAt": "2026-12-11T18:55:00.000Z",
-      "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
-      "category": "Breaches & Ransomware",
-      "source": "The Record",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "publishedAt": "2026-12-11T18:20:25.000Z",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "category": "Breaches & Ransomware",
-      "source": "BleepingComputer",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "publishedAt": "2026-12-11T17:48:35.000Z",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-      "category": "Cloud & Identity",
-      "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Review IAM permissions, public exposure, audit logs and configuration drift across affected cloud services."
-    },
-    {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "publishedAt": "2026-12-11T17:30:58.000Z",
-      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-      "category": "Security Industry",
-      "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Validate the primary source and determine whether the development changes your threat model, controls or response playbooks."
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "publishedAt": "2026-12-11T17:09:20.000Z",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "category": "Breaches & Ransomware",
-      "source": "BleepingComputer",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "publishedAt": "2026-12-11T16:41:37.000Z",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "The Hacker News",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-      "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-      "publishedAt": "2026-12-11T16:28:00.000Z",
-      "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
-      "category": "Breaches & Ransomware",
-      "source": "The Record",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-      "publishedAt": "2026-12-11T15:25:18.000Z",
-      "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .",
-      "category": "Threat Intelligence",
-      "source": "SecurityWeek",
-      "urgency": "Monitor",
-      "defensiveAction": "Hunt for reported indicators and behaviors in telemetry; map techniques to ATT&CK and tune detections."
-    },
-    {
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "publishedAt": "2026-12-11T15:01:11.000Z",
-      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-      "category": "Cloud & Identity",
-      "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Review IAM permissions, public exposure, audit logs and configuration drift across affected cloud services."
-    },
-    {
-      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-      "publishedAt": "2026-12-11T14:15:00.000Z",
-      "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
-      "category": "Breaches & Ransomware",
-      "source": "SecurityWeek",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
-      "category": "AI Security",
-      "source": "SecurityWeek",
-      "urgency": "Monitor",
-      "defensiveAction": "Review model and data access boundaries, prompt and tool permissions, sensitive-data handling, and abuse monitoring."
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "publishedAt": "2026-12-11T13:37:18.000Z",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "The Hacker News",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "publishedAt": "2026-12-11T13:32:50.000Z",
-      "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
-      "category": "Breaches & Ransomware",
-      "source": "SecurityWeek",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "publishedAt": "2026-12-11T12:40:00.000Z",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
-      "category": "AI Security",
-      "source": "The Hacker News",
-      "urgency": "Monitor",
-      "defensiveAction": "Review model and data access boundaries, prompt and tool permissions, sensitive-data handling, and abuse monitoring."
-    },
-    {
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-      "publishedAt": "2026-12-11T12:15:28.000Z",
-      "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
-      "category": "Breaches & Ransomware",
-      "source": "SecurityWeek",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "publishedAt": "2026-12-11T12:00:03.000Z",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-      "category": "Breaches & Ransomware",
-      "source": "The Hacker News",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a class=\"Hyperlink SCXW132809344 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-140097\" target=\"_blank\" rel=\"noreferrer noopener\"><u>CVE-2026-140097</u></a>&nbsp;Vite Improper Encoding or Esc",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "CISA Advisories",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "Avant Data Breach Impacts Close to 11 Million People",
-      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-      "publishedAt": "2026-12-11T11:54:55.000Z",
-      "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
-      "category": "Breaches & Ransomware",
-      "source": "SecurityWeek",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "publishedAt": "2026-12-11T10:58:58.000Z",
-      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-      "category": "Breaches & Ransomware",
-      "source": "BleepingComputer",
-      "urgency": "High attention",
-      "defensiveAction": "Review relevant detections and access logs, validate exposure, rotate affected credentials where appropriate, and rehearse containment and recovery."
-    },
-    {
-      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-      "publishedAt": "2026-12-11T10:42:05.000Z",
-      "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "SecurityWeek",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "publishedAt": "2026-12-11T09:34:17.000Z",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "BleepingComputer",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-      "publishedAt": "2026-12-11T09:33:14.000Z",
-      "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
-      "category": "Cloud & Identity",
-      "source": "SecurityWeek",
-      "urgency": "Monitor",
-      "defensiveAction": "Review IAM permissions, public exposure, audit logs and configuration drift across affected cloud services."
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "publishedAt": "2026-12-11T09:19:37.000Z",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "category": "Vulnerabilities & Zero-Days",
-      "source": "The Hacker News",
-      "urgency": "High attention",
-      "defensiveAction": "Check affected versions and exposure, validate exploitation status, then prioritize vendor patches or mitigations on internet-facing assets."
-    },
-    {
-      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-      "publishedAt": "2026-12-11T08:56:38.000Z",
-      "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
-      "category": "Security Industry",
-      "source": "SecurityWeek",
-      "urgency": "Monitor",
-      "defensiveAction": "Validate the primary source and determine whether the development changes your threat model, controls or response playbooks."
-    },
-    {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "publishedAt": "2026-12-11T08:23:15.000Z",
-      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-      "category": "Security Industry",
-      "source": "BleepingComputer",
-      "urgency": "Monitor",
-      "defensiveAction": "Validate the primary source and determine whether the development changes your threat model, controls or response playbooks."
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "publishedAt": "2026-12-11T08:13:21.000Z",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-      "category": "AI Security",
-      "source": "The Hacker News",
-      "urgency": "Monitor",
-      "defensiveAction": "Review model and data access boundaries, prompt and tool permissions, sensitive-data handling, and abuse monitoring."
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "publishedAt": "2026-12-11T07:19:57.000Z",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
-      "category": "Security Industry",
-      "source": "The Hacker News",
-      "urgency": "Monitor",
-      "defensiveAction": "Validate the primary source and determine whether the development changes your threat model, controls or response playbooks."
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "publishedAt": "2026-12-11T07:06:30.000Z",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
       "category": "Vulnerabilities & Zero-Days",
       "source": "The Hacker News",
       "urgency": "High attention",
